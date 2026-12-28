@@ -6,4 +6,4 @@ This browser simulator uses imaginary rupees in memory. Refresh to reset it. No 
 
 Open index.html in a browser or serve this folder with a static web server. No build or API key is required.
 
-Created by [Krrish Choure](https://krrish-choure.vercel.app/).
+Created by [Krrish Choure](https://krishchoure.vercel.app/).

@@ -1,8 +1,16 @@
+# ATM Simulator
+
+[Live demo](https://practice-atm.vercel.app/) · [Portfolio](https://krishchoure.vercel.app/) · [GitHub profile](https://github.com/krish50052)
+
+A Java Swing and MySQL ATM simulator with a browser edition for practising deposits and withdrawals.
+
+**Built with** Java · Swing · MySQL
+
 ## Browser edition
 
-[Open ATM Simulator](https://atm-simulator-krrish.vercel.app/) · [Browser source](web/)
+An ATM simulator for practising deposits, withdrawals and balance checks with simulated funds. The desktop version uses Java Swing and MySQL. In the browser edition, visitors can try a transaction, see an insufficient balance warning and review a mini statement without entering any banking details.
 
-Practise deposits, withdrawals and statement checks in a simulated ATM. Java and MySQL source with a browser edition.
+Open [web/index.html](web/index.html) to try the demo locally. Vercel publishes only the [web](web/) directory.
 
 ---
 
@@ -12,7 +20,7 @@ A Java-based ATM simulator application with a modern Swing GUI and MySQL databas
 
 ## 📊 Quick Links
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/krish50052/Bank_Management_System)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/krish50052/atm-simulator)
 [![Java](https://img.shields.io/badge/Java-1.8%2B-red?style=for-the-badge&logo=java)](https://www.java.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-blue?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -30,8 +38,8 @@ A Java-based ATM simulator application with a modern Swing GUI and MySQL databas
 
 #### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/krish50052/Bank_Management_System.git
-cd Bank_Management_System/ATM-Simulator-System-master/ATM-Simulator-System
+git clone https://github.com/krish50052/atm-simulator.git
+cd atm-simulator/ATM-Simulator-System-master/ATM-Simulator-System
 ```
 
 #### 2️⃣ Setup MySQL Database
