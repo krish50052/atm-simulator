@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATM Simulator | Krrish Choure</title>
+<meta name="description" content="Practise deposits, withdrawals and statement checks in a simulated ATM. Java and MySQL source with a browser edition.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body><header><b><i aria-hidden="true"></i>ATM Simulator</b><a href="https://github.com/krish50052/Bank_Management_System">View source ↗</a></header>
+<main><p class="micro">Training account &nbsp; / &nbsp; Simulated funds only</p><h1>Practice ATM</h1>
+<section><div class="screen"><div class="micro">Available balance</div><h2 id="balance"></h2><label for="amount">Amount in whole rupees</label><input type="number" id="amount" min="1" step="1" max="100000" value="500">
+<div class="row"><button id="deposit" class="primary">Deposit ↓</button><button id="withdraw">Withdraw ↑</button></div><div role="status" id="msg">Try a transaction up to ₹1,00,000.</div></div>
+<article><div class="row"><b>Mini statement</b><button id="reset">Start over</button></div><ol id="history"></ol><small>Last five entries · This tab only</small></article></section></main>
+<footer><a href="https://krrish-choure.vercel.app/">Krrish Choure ↗</a><span>Browser edition</span></footer></body></html>
